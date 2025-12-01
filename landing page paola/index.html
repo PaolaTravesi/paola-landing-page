@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Paola García Travesi | Social Media Manager</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Social Media Manager specialized in strategic content, short-form video and professional social media management."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --bg-alt: #ffffff;
+      --accent: #b055ff;
+      --accent-soft: rgba(176, 85, 255, 0.08);
+      --text-main: #111217;
+      --text-muted: #555a66;
+      --border: #e1e2e7;
+      --shadow-soft: 0 14px 40px rgba(15, 19, 40, 0.1);
+      --radius-lg: 18px;
+      --radius-xl: 26px;
+      --transition: 0.25s ease;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top left, #f0ebff, #f5f5f7 45%);
+      color: var(--text-main);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Layout */
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 36px 20px 70px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 36px;
+    }
+
+    .logo {
+      font-weight: 600;
+      font-size: 1.2rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .nav-links a {
+      position: relative;
+      padding-bottom: 2px;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent), #ff7ac1);
+      transition: width var(--transition);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .btn {
+      border-radius: 999px;
+      padding: 10px 20px;
+      font-size: 0.9rem;
+      border: none;
+      cursor: pointer;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      transition: transform var(--transition), box-shadow var(--transition),
+        background var(--transition), color var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), #ff7ac1);
+      color: #ffffff;
+      box-shadow: 0 10px 30px rgba(176, 85, 255, 0.45);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 40px rgba(176, 85, 255, 0.55);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-main);
+    }
+
+    .btn-ghost:hover {
+      background: #ffffff;
+      box-shadow: 0 12px 30px rgba(15, 19, 40, 0.08);
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1.4fr);
+      gap: 44px;
+      align-items: center;
+      margin-bottom: 70px;
+    }
+
+    .hero-text h1 {
+      font-size: clamp(2.2rem, 3vw, 2.8rem);
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+
+    .hero-text h1 span {
+      background: linear-gradient(135deg, var(--accent), #ff7ac1);
+      -webkit-background-clip: text; /* for Chrome / Safari */
+      background-clip: text;         /* estandar */
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      max-width: 540px;
+      margin-bottom: 26px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(0, 0, 0, 0.06);
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(8px);
+      color: var(--text-muted);
+    }
+
+    .badge-strong {
+      border: none;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .hero-note {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    .hero-note span {
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: var(--radius-xl);
+      padding: 24px 22px 26px;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      display: grid;
+      gap: 16px;
+    }
+
+    .hero-card-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 4px;
+    }
+
+    .avatar {
+      width: 78px;
+      height: 78px;
+      border-radius: 999px;
+      overflow: hidden;
+      border: 2px solid #ffffff;
+      box-shadow: 0 10px 25px rgba(15, 19, 40, 0.25);
+      flex-shrink: 0;
+    }
+
+    .hero-card-header h2 {
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+
+    .hero-card-header p {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .hero-metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.82rem;
+      margin-top: 2px;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 0.98rem;
+    }
+
+    .metric span {
+      color: var(--text-muted);
+    }
+
+    .hero-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* Sections */
+
+    section {
+      margin-bottom: 72px;
+    }
+
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 30px;
+    }
+
+    .section-heading h3 {
+      font-size: 1.3rem;
+    }
+
+    .section-heading p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      max-width: 440px;
+    }
+
+    /* Services */
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .service-card {
+      background: var(--bg-alt);
+      border-radius: var(--radius-lg);
+      padding: 20px 18px 22px;
+      border: 1px solid var(--border);
+      box-shadow: 0 6px 18px rgba(15, 19, 40, 0.04);
+      transition: transform var(--transition), box-shadow var(--transition),
+        border-color var(--transition), background var(--transition);
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(15, 19, 40, 0.09);
+      border-color: rgba(176, 85, 255, 0.25);
+      background: #ffffff;
+    }
+
+    .service-label {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .service-card h4 {
+      font-size: 0.98rem;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .service-list {
+      list-style: none;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .service-list li {
+      margin-bottom: 4px;
+    }
+
+    .service-list li::before {
+      content: "•";
+      margin-right: 6px;
+      color: var(--accent);
+    }
+
+    /* Plans */
+
+    .plans {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .plan-card {
+      background: var(--bg-alt);
+      border-radius: var(--radius-lg);
+      padding: 20px 18px 22px;
+      border: 1px solid var(--border);
+      font-size: 0.84rem;
+    }
+
+    .plan-card.highlight {
+      border-color: rgba(176, 85, 255, 0.6);
+      box-shadow: 0 14px 40px rgba(176, 85, 255, 0.18);
+      background: radial-gradient(circle at top left, #f7efff, #ffffff);
+    }
+
+    .plan-name {
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .plan-desc {
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .plan-price {
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .plan-price span {
+      font-size: 0.82rem;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    .plan-list {
+      list-style: none;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .plan-list li {
+      margin-bottom: 4px;
+    }
+
+    .plan-list li::before {
+      content: "–";
+      margin-right: 4px;
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* About */
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.7fr) minmax(0, 1.2fr);
+      gap: 30px;
+    }
+
+    .about-text {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .about-text p {
+      margin-bottom: 14px;
+    }
+
+    .about-highlight {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: var(--radius-lg);
+      padding: 18px 18px 20px;
+      border: 1px solid var(--border);
+      font-size: 0.83rem;
+      box-shadow: 0 10px 26px rgba(15, 19, 40, 0.07);
+    }
+
+    .about-highlight strong {
+      color: var(--accent);
+    }
+
+    .about-list {
+      list-style: none;
+      margin-top: 10px;
+      color: var(--text-muted);
+    }
+
+    .about-list li {
+      margin-bottom: 6px;
+    }
+
+    .about-list li::before {
+      content: "•";
+      margin-right: 6px;
+      color: var(--accent);
+    }
+
+    /* Portfolio */
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .portfolio-card {
+      background: var(--bg-alt);
+      border-radius: var(--radius-lg);
+      padding: 18px 18px 20px;
+      border: 1px solid var(--border);
+      box-shadow: 0 6px 18px rgba(15, 19, 40, 0.04);
+      font-size: 0.85rem;
+    }
+
+    .portfolio-card h4 {
+      font-size: 0.96rem;
+      margin-bottom: 6px;
+    }
+
+    .portfolio-card p {
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .portfolio-card a {
+      color: var(--accent);
+      font-size: 0.85rem;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Contact */
+
+    .contact {
+      background: #ffffff;
+      border-radius: var(--radius-xl);
+      padding: 22px 22px 26px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.4fr);
+      gap: 26px;
+    }
+
+    .contact p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .contact-details {
+      font-size: 0.86rem;
+    }
+
+    .contact-details div {
+      margin-bottom: 8px;
+    }
+
+    .contact-details span {
+      font-weight: 500;
+    }
+
+    .contact-details a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+    }
+
+    form {
+      display: grid;
+      gap: 12px;
+      font-size: 0.84rem;
+    }
+
+    label {
+      font-weight: 500;
+      font-size: 0.8rem;
+    }
+
+    input,
+    textarea {
+      padding: 9px 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      outline: none;
+      font-family: inherit;
+      font-size: 0.84rem;
+      background: #f9f9fb;
+      transition: border-color var(--transition), box-shadow var(--transition),
+        background var(--transition);
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: rgba(176, 85, 255, 0.8);
+      box-shadow: 0 0 0 1px rgba(176, 85, 255, 0.25);
+      background: #ffffff;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    footer {
+      margin-top: 46px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    /* Scroll reveal */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      .contact {
+        grid-template-columns: 1fr;
+      }
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+      .services-grid,
+      .plans,
+      .portfolio-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 680px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+      .nav-links {
+        display: none;
+      }
+      .hero {
+        margin-top: 8px;
+      }
+      .services-grid,
+      .plans,
+      .portfolio-grid {
+        grid-template-columns: 1fr;
+      }
+      .page {
+        padding-inline: 16px;
+      }
+      .contact {
+        padding: 18px 16px 22px;
+      }
+      .hero-card {
+        padding: 20px 18px 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="logo">Elevate<span>WithPaola</span></div>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#plans">Packages</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-ghost">Book a call</a>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero reveal">
+      <div class="hero-text">
+        <h1>
+          Social Media Manager for brands that want to
+          <span>look and sound professional.</span>
+        </h1>
+        <p class="hero-subtitle">
+          I help entrepreneurs, creators and brands build a solid presence on
+          social media through strategy, consistent content and thoughtful
+          execution.
+        </p>
+
+        <div class="hero-badges">
+          <span class="badge badge-strong">Strategy · Content · Execution</span>
+          <span class="badge">Instagram &amp; TikTok</span>
+          <span class="badge">Short-form video</span>
+          <span class="badge">Content calendars</span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Work with me</a>
+          <a
+            href="https://www.linkedin.com/in/paola-garcia-travesi-083b02284"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-ghost"
+            >View LinkedIn profile</a
+          >
+        </div>
+        <p class="hero-note">
+          Currently available for <span>freelance projects</span> and
+          collaborations with agencies.
+        </p>
+      </div>
+
+      <aside class="hero-card">
+        <div class="hero-card-header">
+          <div class="avatar">
+            <!-- Replace with your real photo file -->
+            <img src="paola-profile.jpg" alt="Paola García Travesi headshot" />
+          </div>
+          <div>
+            <h2>Paola García Travesi</h2>
+            <p>Social Media Manager · Content & Strategy</p>
+          </div>
+        </div>
+        <p class="hero-label">Recent experience</p>
+        <div class="hero-metrics">
+          <div class="metric">
+            <strong>12+ accounts</strong>
+            <span>managed at the same time</span>
+          </div>
+          <div class="metric">
+            <strong>120+ posts / day</strong>
+            <span>across different platforms</span>
+          </div>
+          <div class="metric">
+            <strong>Short-form content</strong>
+            <span>Reels, TikTok & social video</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="reveal">
+      <div class="section-heading">
+        <div>
+          <h3>Core services</h3>
+        </div>
+        <p>
+          I can support you from strategic planning to daily posting, adapting
+          to the stage and needs of your brand.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <p class="service-label">Social media management</p>
+          <h4>Instagram &amp; TikTok Management</h4>
+          <p>
+            Ongoing management of your main platforms with a focus on clarity,
+            consistency and brand-building.
+          </p>
+          <ul class="service-list">
+            <li>Monthly content planning</li>
+            <li>Scheduling and publishing</li>
+            <li>Basic profile optimization</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <p class="service-label">Short-form video</p>
+          <h4>Reels &amp; TikTok Content</h4>
+          <p>
+            Editing of short-form videos aligned with current trends and your
+            communication goals.
+          </p>
+          <ul class="service-list">
+            <li>Editing in CapCut / similar tools</li>
+            <li>On-screen text, cuts and dynamic pacing</li>
+            <li>Hook and format suggestions</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <p class="service-label">Planning & copy</p>
+          <h4>Content Calendars & Copywriting</h4>
+          <p>
+            A clear structure so you know what to post, when and with what
+            focus, without improvising.
+          </p>
+          <ul class="service-list">
+            <li>Monthly content calendars</li>
+            <li>Captions aligned with your tone of voice</li>
+            <li>Ideas for Stories and key pieces</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <p class="service-label">Consulting</p>
+          <h4>1:1 Strategy Sessions</h4>
+          <p>
+            Focused sessions to review your current content, positioning and
+            opportunities.
+          </p>
+          <ul class="service-list">
+            <li>Profile and content review</li>
+            <li>Practical, prioritized recommendations</li>
+            <li>Follow-up summary after the call</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <p class="service-label">Optimization</p>
+          <h4>Profile & Content Pillars</h4>
+          <p>
+            Adjustments to your bio, messaging and content pillars so your
+            profile communicates clearly and professionally.
+          </p>
+          <ul class="service-list">
+            <li>Bio and key sections rewriting</li>
+            <li>Content pillar proposal</li>
+            <li>Basic visual recommendations</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <p class="service-label">Collaboration</p>
+          <h4>Support for Agencies</h4>
+          <p>
+            External support for agencies that need an extra pair of hands in
+            content, planning or publishing.
+          </p>
+          <ul class="service-list">
+            <li>Account support and implementation</li>
+            <li>Content creation under guidelines</li>
+            <li>Clear, professional communication</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Plans -->
+    <section id="plans" class="reveal">
+      <div class="section-heading">
+        <div>
+          <h3>Reference packages</h3>
+        </div>
+        <p>
+          Pricing can be adjusted depending on the number of platforms, content
+          volume and specific scope. These packages are a starting point.
+        </p>
+      </div>
+
+      <div class="plans">
+        <article class="plan-card">
+          <p class="plan-name">Essential</p>
+          <p class="plan-desc">
+            For early-stage projects that need a clean and consistent presence.
+          </p>
+          <p class="plan-price">
+            From $200–$300 USD / month <span>(1 main platform)</span>
+          </p>
+          <ul class="plan-list">
+            <li>8–12 posts per month</li>
+            <li>Captions & basic hashtags</li>
+            <li>Content scheduling</li>
+          </ul>
+        </article>
+
+        <article class="plan-card highlight">
+          <p class="plan-name">Growth</p>
+          <p class="plan-desc">
+            For brands ready to increase visibility and build momentum.
+          </p>
+          <p class="plan-price">
+            From $450–$650 USD / month <span>(up to 2 platforms)</span>
+          </p>
+          <ul class="plan-list">
+            <li>16–20 posts per month</li>
+            <li>2–4 Reels/TikToks per month</li>
+            <li>Editorial calendar & basic insights</li>
+          </ul>
+        </article>
+
+        <article class="plan-card">
+          <p class="plan-name">Strategy & Management</p>
+          <p class="plan-desc">
+            For brands that require full, ongoing support and strategic
+            direction.
+          </p>
+          <p class="plan-price">
+            From $800–$1,200 USD / month <span>(2–3 platforms)</span>
+          </p>
+          <ul class="plan-list">
+            <li>Consistent monthly content</li>
+            <li>Short-form video aligned to goals</li>
+            <li>Monthly reporting & optimization</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="reveal">
+      <div class="section-heading">
+        <div>
+          <h3>About Me</h3>
+        </div>
+        <p>
+          Communication, strategy and execution: three elements I combine
+          so that social media becomes a real asset, not just another task.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I’m a Communication graduate with experience in digital marketing,
+            social media and content creation for different types of audiences.
+            I’ve worked both directly with brands and alongside creative teams,
+            which helps me connect business goals with content that actually
+            makes sense.
+          </p>
+          <p>
+            In my most recent roles I have managed multiple accounts
+            simultaneously, with a high volume of daily posts, taking care of
+            tone of voice, visual consistency and brand guidelines.
+          </p>
+          <p>
+            I enjoy working with people and projects that value clarity,
+            professional communication and medium-term growth.
+          </p>
+        </div>
+        <aside class="about-highlight">
+          <strong>How I like to work</strong>
+          <ul class="about-list">
+            <li>I listen first: goals, context and resources.</li>
+            <li>
+              I propose a clear structure (timelines, deliverables, feedback
+              flow).
+            </li>
+            <li>
+              I focus on content that is coherent, sustainable and useful for
+              your brand, not just “filling the feed”.
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="reveal">
+      <div class="section-heading">
+        <div>
+          <h3>Selected work</h3>
+        </div>
+        <p>
+          A glimpse into some of the accounts and content styles I’ve worked
+          with. More detailed examples can be shared upon request.
+        </p>
+      </div>
+
+      <div class="portfolio-grid">
+        <article class="portfolio-card">
+          <h4>Astro Esencia · TikTok</h4>
+          <p>
+            Content support and strategy for an astrology creator: short-form
+            educational videos, trends adapted to the niche and clear brand
+            voice.
+          </p>
+          <a
+            href="https://www.tiktok.com/@astro.esencia"
+            target="_blank"
+            rel="noopener"
+            >Visit account</a
+          >
+        </article>
+
+        <article class="portfolio-card">
+          <h4>La Pawis · Personal brand</h4>
+          <p>
+            Personal account used as a creative lab to experiment with formats,
+            storytelling and topics around lifestyle, work and internet culture.
+          </p>
+          <a
+            href="https://www.tiktok.com/@lapawis4"
+            target="_blank"
+            rel="noopener"
+            >Visit account</a
+          >
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="reveal">
+      <div class="section-heading">
+        <div>
+          <h3>Contact</h3>
+        </div>
+        <p>
+          If you’d like to explore a collaboration or receive a tailored
+          proposal for your project, feel free to reach out.
+        </p>
+      </div>
+
+      <div class="contact">
+        <div>
+          <p>
+            I usually reply within 24–48 business hours. The more context you
+            share about your brand and needs, the more accurate the proposal
+            will be.
+          </p>
+          <div class="contact-details">
+            <div>
+              <span>Freelance email:</span>
+              <br />
+              <a href="mailto:elevatewithpaola@gmail.com"
+                >elevatewithpaola@gmail.com</a
+              >
+            </div>
+            <div>
+              <span>LinkedIn:</span>
+              <br />
+              <a
+                href="https://www.linkedin.com/in/paola-garcia-travesi-083b02284"
+                target="_blank"
+                rel="noopener"
+                >linkedin.com/in/paola-garcia-travesi-083b02284</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <form
+          action="mailto:elevatewithpaola@gmail.com"
+          method="post"
+          enctype="text/plain"
+        >
+          <div>
+            <label for="name">Name</label>
+            <input
+              id="name"
+              name="Name"
+              type="text"
+              placeholder="Your name or brand name"
+              required
+            />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="Email"
+              type="email"
+              placeholder="you@example.com"
+              required
+            />
+          </div>
+          <div>
+            <label for="details">Tell me a bit about your project</label>
+            <textarea
+              id="details"
+              name="Message"
+              placeholder="What you need help with, platforms involved, current stage..."
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            Send message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Paola García Travesi · Social Media Manager.
+      Landing page for freelance clients and collaborations.
+    </footer>
+  </div>
+
+  <script>
+    // Footer year
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    // Scroll reveal
+    const reveals = document.querySelectorAll(".reveal");
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        threshold: 0.12,
+      }
+    );
+
+    reveals.forEach((section) => {
+      observer.observe(section);
+    });
+  </script>
+</body>
+</html>
